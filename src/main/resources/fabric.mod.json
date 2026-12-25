@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "mimcooldown",
+  "version": "1.0.0",
+  "name": "Mim Cooldown",
+  "description": "Licznik odnowienia kostiumu Mima",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.mimcooldown.MimCooldownClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
